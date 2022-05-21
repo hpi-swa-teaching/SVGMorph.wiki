@@ -26,8 +26,8 @@
 * alle Methoden ohne return value haben einen Punkt am Ende
 * der letzte Aufruf im Block hat kein Punkt z.B.: [self abandon].
 
-How to?
+### How to?
 * Blöcke, siehe applyPhysics, step
 
-ACHTUNG:
+### ACHTUNG:
 * -> bitte auf Konsistenz in den Klassenkommentaren achten (besonders Groß-/Kleinschreibung)
