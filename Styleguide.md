@@ -6,7 +6,9 @@
     • self überall einsetzen
     • Nie element, object oder each in iteratoren
     • ! Auch auf Klassenseite überprüfen!
-Einrückung & Leerzeichen
+
+* sfdsd
+### Einrückung & Leerzeichen
     • Nie mehr als ein Statement in einer Zeile
     • Positionen mit x @ y angeben (Leerzeichen beachten) 
     • if branches immer in nächste Zeile
