@@ -9,9 +9,9 @@
 
 ### Einrückung & Leerzeichen
 * Nie mehr als ein Statement in einer Zeile
-** Positionen mit x @ y angeben (Leerzeichen beachten) 
-    • if branches immer in nächste Zeile
-        ◦ genau eine Einrückung für ifTrue/ifFalse in der nächsten Zeile
+* Positionen mit x @ y angeben (Leerzeichen beachten) 
+* if branches immer in nächste Zeile
+> genau eine Einrückung für ifTrue/ifFalse in der nächsten Zeile
         ◦ für jeden neuen if branch je eine Einrückung
     • Schleife mit nur einem Statement in einer Zeile schreibenzB xy do: [:entity | entity]
         ◦ Beispiel für mehrzeilige Schleife:
@@ -31,3 +31,12 @@ How to?
 
 ACHTUNG:
 -> bitte auf Konsistenz in den Klassenkommentaren achten (besonders Groß-/Kleinschreibung)
+
+***
+
+***
+
+***
+
+***
+> > > 
