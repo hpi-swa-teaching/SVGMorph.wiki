@@ -1,4 +1,4 @@
-# Allgemein
+### Allgemein
     • Auf Leerzeichen/zeilen am Ende von Methoden achten! 
     • Kein defensives Klammern
     • Methodenkategorien, benennung,... überdenken
