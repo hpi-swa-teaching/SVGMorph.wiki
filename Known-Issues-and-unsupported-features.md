@@ -1,3 +1,8 @@
+# Unsupported Features of SVG
+- SVG Patterns
+- SVG Linking(results in white windows with nothing in them)
+- SVG Animations(not nothing shows up the opened window or if it does it is not animated)
+
 # Known Issues
 - sometimes TextMorphs, when reduced in size, do not shrink but disappear upward from the field of view
 - when enlarging textMorph, size changes do not happen smoothly but rather sudden
