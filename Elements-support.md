@@ -1,0 +1,278 @@
+This document provides an overview of all SVG elements (as listed at <https://developer.mozilla.org/en-US/docs/Web/SVG/Element>) and wheter they are supported by this project.
+Empty sections represent that it is currently unknown whether the element is supported or not.
+
+**Please note:** According to the specification, a user agent should treat all unknown elements as `<g>`. This is not implemented in this project yet.
+
+## `<a>`
+
+Not supported
+
+## `<altGlyph>`
+
+:warning: Deprecated – Won't be supported
+
+## `<altGlyphDef>`
+
+:warning: Deprecated – Won't be supported
+
+## `<altGlyphItem>`
+
+:warning: Deprecated – Won't be supported
+
+## `<animate>`
+
+Not supported
+
+## `<animateColor>`
+
+:warning: Deprecated – Won't be supported
+
+## `<animateMotion>`
+
+Not supported
+
+## `<animateTransform>`
+
+Not supported
+
+## `<circle>`
+
+## `<clipPath>`
+
+## `<cursor>`
+
+:warning: Deprecated – Won't be supported
+
+## `<defs>`
+
+## `<desc>`
+
+Not supported
+
+## `<discard>`
+
+Not supported
+
+## `<ellipse>`
+
+## `<feBlend>`
+
+Not supported
+
+## `<feColorMatrix>`
+
+Not supported
+
+## `<feComponentTransfer>`
+
+Not supported
+
+## `<feComposite>`
+
+Not supported
+
+## `<feConvolvematrix>`
+
+Not supported
+
+## `<feDiffuseLighting>`
+
+Not supported
+
+## `<feDisplacementMap>`
+
+Not supported
+
+## `<feDistantLight>`
+
+Not supported
+
+## `<feDropShadow>`
+
+Not supported
+
+## `<feFlood>`
+
+Not supported
+
+## `<feFuncA>`
+
+Not supported
+
+## `<feFuncB>`
+
+Not supported
+
+## `<feFuncG>`
+
+Not supported
+
+## `<feFuncR>`
+
+Not supported
+
+## `<feGaussianBlur>`
+
+Not supported
+
+## `<feImage>`
+
+Not supported
+
+## `<feMerge>`
+
+Not supported
+
+## `<feMergeNode>`
+
+Not supported
+
+## `<feMorphology>`
+
+Not supported
+
+## `<feOffset>`
+
+Not supported
+
+## `<fePointLight>`
+
+Not supported
+
+## `<feSpecularLighting>`
+
+Not supported
+
+## `<feSpotLight>`
+
+Not supported
+
+## `<feTile>`
+
+Not supported
+
+## `<feTurbulence>`
+
+Not supported
+
+## `<filter>`
+
+Not supported
+
+## `<font>`
+
+:warning: Deprecated – Won't be supported
+
+## `<font-face>`
+
+:warning: Deprecated – Won't be supported
+
+## `<font-face-format>`
+
+:warning: Deprecated – Won't be supported
+
+## `<font-face-name>`
+
+:warning: Deprecated – Won't be supported
+
+## `<font-face-src>`
+
+:warning: Deprecated – Won't be supported
+
+## `<font-face-uri>`
+
+:warning: Deprecated – Won't be supported
+
+## `<foreignObject>`
+
+Not supported
+
+## `<g>`
+
+## `<glyph>`
+
+:warning: Deprecated – Won't be supported
+
+## `<glyphRef>`
+
+:warning: Deprecated – Won't be supported
+
+## `<hatch>`
+
+## `<hatchpath>`
+
+## `<hkern>`
+
+:warning: Deprecated – Won't be supported
+
+## `<image>`
+
+## `<line>`
+
+## `<linearGradient>`
+
+## `<marker>`
+
+## `<mask>`
+
+## `<metadata>`
+
+## `<missing-glyph>`
+
+:warning: Deprecated – Won't be supported
+
+## `<mpath>`
+
+## `<path>`
+
+## `<pattern>`
+
+## `<polygon>`
+
+## `<polyline>`
+
+## `<radialGradient>`
+
+## `<rect>`
+
+## `<script>`
+
+Not supported
+
+## `<set>`
+
+## `<stop>`
+
+## `<style>`
+
+## `<svg>`
+
+## `<switch>`
+
+## `<symbol>`
+
+## `<text>`
+
+## `<textPath>`
+
+## `<title>`
+
+## `<tref>`
+
+:warning: Deprecated – Won't be supported
+
+## `<tspan>`
+
+Partial support
+
+### Known Bugs
+
+- `<tspan>`s without a position specified, will always be placed at the position of the surrounding `<text>` element rather than at the correct position in the text flow.
+
+## `<use>`
+
+## `<view>`
+
+## `<vkern>`
+
+:warning: Deprecated – Won't be supported
