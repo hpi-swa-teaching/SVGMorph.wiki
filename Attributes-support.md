@@ -1,5 +1,19 @@
-This document provides an overview of all SVG elements (as listed at <https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute>) and wheter they are supported by this project.
+This document provides an overview of all SVG elements (as listed at <https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute>) and whether they are supported by this project.
 If the section for an attribute is empty, it is currently unknown whether the element is supported.
+
+## Explanation
+
+- If an attribute is supported on all elements it may be used on, the section will just say ":heavy_check_mark: Full support".
+- Some attributes might not be supported on all possible elements or they only accept a subset of all possible values. In this case, you will see a table like
+
+`spreadMethod`
+
+|                      | `pad`                        | *All other values* |
+|----------------------|------------------------------|--------------------|
+| `<linearGradient>`   | :heavy_check_mark: Supported | :x: Not supported  |
+| *All other elements* | :x: Not supported            | :x: Not supported  |
+
+*Please note: This table only is an example for support tables. To find out the actual support for the `spreadMethod`-attribute, please take a look [at its section](#spreadmethod).*
 
 ## `accent-height`
 
