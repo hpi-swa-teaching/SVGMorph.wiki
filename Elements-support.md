@@ -55,6 +55,21 @@ Not supported
 
 ## `<ellipse>`
 
+| Attribute | cx                           | cy                           | rx                           | ry                           | pathLength        |
+|-----------|------------------------------|------------------------------|------------------------------|------------------------------|-------------------|
+| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1.) | :x: Not Supported |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+
+### Known Bugs
+
+These defects are related to the bezier-based rendereing approach.
+We chose this approach to fix [!12](https://github.com/hpi-swa-teaching/SVGMorph/issues/12).
+The build-in stroke methods use square stencils, resulting in incorrect renderings for significant `border-width`s.
+
+* [Gradients are not properly supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/67)
+* [Large `border-width`s are rendered incorrectly](https://github.com/hpi-swa-teaching/SVGMorph/issues/66)
+
 ## `<feBlend>`
 
 Not supported
