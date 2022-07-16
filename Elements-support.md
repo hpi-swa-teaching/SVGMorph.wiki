@@ -37,6 +37,17 @@ Not supported
 
 ## `<circle>`
 
+| Attribute | cx                           | cy                           | r                            | pathLength        |
+|-----------|------------------------------|------------------------------|------------------------------|-------------------|
+| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1., 2.) | :X: Not Supported |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. The circle is rendered also for negative `r` values, which does not conform wit the standard.
+
+### Known Bugs
+
+See `<ellipse>`
+
 ## `<clipPath>`
 
 ## `<cursor>`
@@ -57,9 +68,10 @@ Not supported
 
 | Attribute | cx                           | cy                           | rx                           | ry                           | pathLength        |
 |-----------|------------------------------|------------------------------|------------------------------|------------------------------|-------------------|
-| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1.) | :x: Not Supported |
+| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1., 2.) | Partially supported (see 1., 2.) | :x: Not Supported |
 
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. `auto` value is not supported.
 
 ### Known Bugs
 
