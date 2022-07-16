@@ -262,6 +262,13 @@ Not supported
 
 ## `<rect>`
 
+| Attribute | x                            | y                            | width                        | height                       | rx                | ry                | pathLength        |
+|-----------|------------------------------|------------------------------|------------------------------|------------------------------|-------------------|-------------------|-------------------|
+| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1., 2.) | Partially supported (see 1., 2.) | :X: Not Supported | :X: Not Supported | :X: Not Supported |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. `auto` value is not supported
+
 ## `<script>`
 
 Not supported

@@ -152,7 +152,17 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `cx`
 
+|                      | *length*                     | *percentage*                    |
+|----------------------|------------------------------|---------------------------------|
+| `<circle>`           | Partial support (see 1.)     | :x: Not supported               |
+| `<ellipse>`          | Partial support (see 1.)     | :x: Not supported               |
+| `<radialGradient>`   | :x: Not supported            | :heavy_check_mark: Full support |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+
 ## `cy`
+
+See `cx`.
 
 ## `d`
 
@@ -588,6 +598,13 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `r`
 
+|                  | *length*                     | *percentage*            |
+|------------------|------------------------------|-------------------------|
+| <circle>         | Partially supported (see 1.) | :x: Not supported       |
+| <radialGradient> | :grey_question: Unknown      | :grey_question: Unknown |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+
 ## `radius`
 
 ## `referrerPolicy`
@@ -640,10 +657,10 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 |                      | `auto`                       | *length*                     | *percentage*      |
 |----------------------|------------------------------|------------------------------|-------------------|
-| `<circle>`           | N/A                          | Partial support (see 1.)     | :x: Not supported |
 | `<ellipse>`          | :x: Not supported            | Partial support (see 1.)     | :x: Not supported |
+| `<rect>`             | :x: Not supported            | :x: Not supported            | :x: Not supported |
 
-1. Not all units are supported
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 
 ## `ry`
 
@@ -905,6 +922,15 @@ See `rx`.
 
 ## `x`
 
+|                      | *length*                          | *percentage*      |
+|----------------------|-----------------------------------|-------------------|
+| `<rect>`             | :x: Partially supported (see 1.)  | :x: Not supported |
+| `<text>`             | :x: Partially supported (see 1.)  | :x: Not supported |
+| `<tspan>`            | :x: Partially supported (see 1.)  | :x: Not supported |
+| *All other elements* | :x: Not supported                 | :x: Not supported |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+
 ## `x-height`
 
 :warning: This attribute is deprecated. It won't be supported.
@@ -958,6 +984,8 @@ See `rx`.
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `y`
+
+See `x`.
 
 ## `y1`
 
