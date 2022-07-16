@@ -4,6 +4,7 @@ If the section for an attribute is empty, it is currently unknown whether the el
 ## Explanation
 
 - If an attribute is supported on all elements it may be used on, the section will just say ":heavy_check_mark: Full support".
+- If an attribute is not supported on any element, the section will just say ":x: Not supported".
 - Some attributes might not be supported on all possible elements or they only accept a subset of all possible values. In this case, you will see a table like
 
 `spreadMethod`
@@ -21,15 +22,23 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `accumulate`
 
+:x: Not supported
+
 ## `additive`
 
+:x: Not supported
+
 ## `alignment-baseline`
+
+:x: Not supported
 
 ## `alphabetic`
 
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `amplitude`
+
+:x: Not supported
 
 ## `arabic-form`
 
@@ -41,15 +50,23 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `attributeName`
 
+:x: Not supported
+
 ## `attributeType`
 
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `azimuth`
 
+:x: Not supported
+
 ## `baseFrequency`
 
+:x: Not supported
+
 ## `baseline-shift`
+
+:x: Not supported
 
 ## `baseProfile`
 
@@ -61,11 +78,19 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `begin`
 
+:x: Not supported
+
 ## `bias`
+
+:x: Not supported
 
 ## `by`
 
+:x: Not supported
+
 ## `calcMode`
+
+:x: Not supported
 
 ## `cap-height`
 
@@ -79,21 +104,35 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `clipPathUnits`
 
+:x: Not supported
+
 ## `clip-path`
+
+:x: Not supported
 
 ## `clip-rule`
 
+:x: Not supported
+
 ## `color`
+
+:x: Not supported
 
 ## `color-interpolation`
 
+:x: Not supported
+
 ## `color-interpolation-filters`
+
+:x: Not supported
 
 ## `color-profile`
 
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `color-rendering`
+
+:x: Not supported
 
 ## `contentScriptType`
 
@@ -105,7 +144,11 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `crossorigin`
 
+:x: Not supported
+
 ## `cursor`
+
+:x: Not supported
 
 ## `cx`
 
@@ -115,29 +158,49 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `decelerate`
 
+:x: Not supported
+
 ## `descent`
 
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `diffuseConstant`
 
+:x: Not supported
+
 ## `direction`
+
+:x: Not supported
 
 ## `display`
 
 ## `divisor`
 
+:x: Not supported
+
 ## `dominant-baseline`
+
+:x: Not supported
 
 ## `dur`
 
+:x: Not supported
+
 ## `dx`
+
+:x: Not supported
 
 ## `dy`
 
+:x: Not supported
+
 ## `edgeMode`
 
+:x: Not supported
+
 ## `elevation`
+
+:x: Not supported
 
 ## `enable-background`
 
@@ -145,9 +208,19 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `end`
 
+:x: Not supported
+
 ## `exponent`
 
+:x: Not supported
+
 ## `fill`
+
+|                      | `currentcolor`             | *All other values*      |
+|----------------------|----------------------------|-------------------------|
+| *All other elements* | :x: Not supported (see 1.) | :grey_question: Unknown |
+
+1. As the [`color` attribute](#color) is not supported yet, `currentcolor` cannot be used
 
 ## `fill-opacity`
 
@@ -155,15 +228,23 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `filter`
 
+:x: Not supported
+
 ## `filterRes`
 
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `filterUnits`
 
+:x: Not supported
+
 ## `flood-color`
 
+:x: Not supported
+
 ## `flood-opacity`
+
+:x: Not supported
 
 ## `font-family`
 
@@ -171,19 +252,31 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `font-size-adjust`
 
+:x: Not supported
+
 ## `font-stretch`
+
+:x: Not supported
 
 ## `font-style`
 
+:x: Not supported
+
 ## `font-variant`
 
+:x: Not supported
+
 ## `font-weight`
+
+:x: Not supported
 
 ## `format`
 
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `from`
+
+:x: Not supported
 
 ## `fr`
 
@@ -227,7 +320,11 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `href`
 
+:x: Not supported
+
 ## `hreflang`
+
+:x: Not supported
 
 ## `horiz-adv-x`
 
@@ -245,11 +342,19 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `image-rendering`
 
+:x: Not supported
+
 ## `in`
+
+:x: Not supported
 
 ## `in2`
 
+:x: Not supported
+
 ## `intercept`
+
+:x: Not supported
 
 ## `k`
 
@@ -257,13 +362,23 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `k1`
 
+:x: Not supported
+
 ## `k2`
+
+:x: Not supported
 
 ## `k3`
 
+:x: Not supported
+
 ## `k4`
 
+:x: Not supported
+
 ## `kernelMatrix`
+
+:x: Not supported
 
 ## `kernelUnitLength`
 
@@ -275,39 +390,73 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `keyPoints`
 
+:x: Not supported
+
 ## `keySplines`
+
+:x: Not supported
 
 ## `keyTimes`
 
+:x: Not supported
+
 ## `lang`
+
+:x: Not supported
 
 ## `lengthAdjust`
 
+:x: Not supported
+
 ## `letter-spacing`
+
+:x: Not supported
 
 ## `lighting-color`
 
+:x: Not supported
+
 ## `limitingConeAngle`
+
+:x: Not supported
 
 ## `local`
 
 ## `marker-end`
 
+:x: Not supported
+
 ## `marker-mid`
+
+:x: Not supported
 
 ## `marker-start`
 
+:x: Not supported
+
 ## `markerHeight`
+
+:x: Not supported
 
 ## `markerUnits`
 
+:x: Not supported
+
 ## `markerWidth`
+
+:x: Not supported
 
 ## `mask`
 
+:x: Not supported
+
 ## `maskContentUnits`
 
+:x: Not supported
+
 ## `maskUnits`
+
+:x: Not supported
 
 ## `mathematical`
 
@@ -315,11 +464,19 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `max`
 
+:x: Not supported
+
 ## `media`
+
+:x: Not supported
 
 ## `method`
 
+:x: Not supported
+
 ## `min`
+
+:x: Not supported
 
 ## `mode`
 
@@ -329,15 +486,23 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `numOctaves`
 
+:x: Not supported
+
 ## `offset`
 
 ## `opacity`
 
 ## `operator`
 
+:x: Not supported
+
 ## `order`
 
+:x: Not supported
+
 ## `orient`
+
+:x: Not supported
 
 ## `orientation`
 
@@ -345,11 +510,19 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `origin`
 
+:x: Not supported
+
 ## `overflow`
+
+:x: Not supported
 
 ## `overline-position`
 
+:x: Not supported
+
 ## `overline-thickness`
+
+:x: Not supported
 
 ## `panose-1`
 
@@ -357,33 +530,61 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `paint-order`
 
+:x: Not supported
+
 ## `path`
+
+:x: Not supported
 
 ## `pathLength`
 
+:x: Not supported
+
 ## `patternContentUnits`
+
+:x: Not supported
 
 ## `patternTransform`
 
+:x: Not supported
+
 ## `patternUnits`
+
+:x: Not supported
 
 ## `ping`
 
+:x: Not supported
+
 ## `pointer-events`
+
+:x: Not supported
 
 ## `points`
 
 ## `pointsAtX`
 
+:x: Not supported
+
 ## `pointsAtY`
+
+:x: Not supported
 
 ## `pointsAtZ`
 
+:x: Not supported
+
 ## `preserveAlpha`
+
+:x: Not supported
 
 ## `preserveAspectRatio`
 
+:x: Not supported
+
 ## `primitiveUnits`
+
+:x: Not supported
 
 ## `r`
 
@@ -391,19 +592,33 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `referrerPolicy`
 
+:x: Not supported
+
 ## `refX`
 
+:x: Not supported
+
 ## `refY`
+
+:x: Not supported
 
 ## `rel`
 
 ## `rendering-intent`
 
+:x: Not supported
+
 ## `repeatCount`
+
+:x: Not supported
 
 ## `repeatDur`
 
+:x: Not supported
+
 ## `requiredExtensions`
+
+:x: Not supported
 
 ## `requiredFeatures`
 
@@ -411,9 +626,15 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `restart`
 
+:x: Not supported
+
 ## `result`
 
+:x: Not supported
+
 ## `rotate`
+
+:x: Not supported
 
 ## `rx`
 
@@ -421,9 +642,15 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `scale`
 
+:x: Not supported
+
 ## `seed`
 
+:x: Not supported
+
 ## `shape-rendering`
+
+:x: Not supported
 
 ## `slope`
 
@@ -431,17 +658,29 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `spacing`
 
+:x: Not supported
+
 ## `specularConstant`
+
+:x: Not supported
 
 ## `specularExponent`
 
+:x: Not supported
+
 ## `speed`
+
+:x: Not supported
 
 ## `spreadMethod`
 
 ## `startOffset`
 
+:x: Not supported
+
 ## `stdDeviation`
+
+:x: Not supported
 
 ## `stemh`
 
@@ -453,13 +692,19 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `stitchTiles`
 
+:x: Not supported
+
 ## `stop-color`
 
 ## `stop-opacity`
 
 ## `strikethrough-position`
 
+:x: Not supported
+
 ## `strikethrough-thickness`
+
+:x: Not supported
 
 ## `string`
 
@@ -467,15 +712,31 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `stroke`
 
+|                      | `currentcolor`             | *All other values*      |
+|----------------------|----------------------------|-------------------------|
+| *All other elements* | :x: Not supported (see 1.) | :grey_question: Unknown |
+
+1. As the [`color` attribute](#color) is not supported yet, `currentcolor` cannot be used
+
 ## `stroke-dasharray`
+
+:x: Not supported
 
 ## `stroke-dashoffset`
 
+:x: Not supported
+
 ## `stroke-linecap`
+
+:x: Not supported
 
 ## `stroke-linejoin`
 
+:x: Not supported
+
 ## `stroke-miterlimit`
+
+:x: Not supported
 
 ## `stroke-opacity`
 
@@ -485,31 +746,55 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `surfaceScale`
 
+:x: Not supported
+
 ## `systemLanguage`
+
+:x: Not supported
 
 ## `tabindex`
 
+:x: Not supported
+
 ## `tableValues`
+
+:x: Not supported
 
 ## `target`
 
+:x: Not supported
+
 ## `targetX`
 
+:x: Not supported
+
 ## `targetY`
+
+:x: Not supported
 
 ## `text-anchor`
 
 ## `text-decoration`
 
+:x: Not supported
+
 ## `text-rendering`
+
+:x: Not supported
 
 ## `textLength`
 
+:x: Not supported
+
 ## `to`
+
+:x: Not supported
 
 ## `transform`
 
 ## `transform-origin`
+
+:x: Not supported
 
 ## `type`
 
@@ -523,13 +808,19 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `underline-position`
 
+:x: Not supported
+
 ## `underline-thickness`
+
+:x: Not supported
 
 ## `unicode`
 
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `unicode-bidi`
+
+:x: Not supported
 
 ## `unicode-range`
 
@@ -557,7 +848,11 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `values`
 
+:x: Not supported
+
 ## `vector-effect`
+
+:x: Not supported
 
 ## `version`
 
@@ -581,6 +876,8 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `viewTarget`
 
+:x: Not supported
+
 ## `visibility`
 
 ## `width`
@@ -591,7 +888,11 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `word-spacing`
 
+:x: Not supported
+
 ## `writing-mode`
+
+:x: Not supported
 
 ## `x`
 
@@ -605,7 +906,11 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `xChannelSelector`
 
+:x: Not supported
+
 ## `xlink:actuate`
+
+:x: Not supported
 
 ## `xlink:arcrole`
 
@@ -637,6 +942,8 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `xml:lang`
 
+:x: Not supported
+
 ## `xml:space`
 
 :warning: This attribute is deprecated. It won't be supported.
@@ -649,7 +956,11 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `yChannelSelector`
 
+:x: Not supported
+
 ## `z`
+
+:x: Not supported
 
 ## `zoomAndPan`
 
