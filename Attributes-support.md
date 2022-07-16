@@ -638,7 +638,16 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `rx`
 
+|                      | `auto`                       | *length*                     | *percentage*      |
+|----------------------|------------------------------|------------------------------|-------------------|
+| `<circle>`           | N/A                          | Partial support (see 1.)     | :x: Not supported |
+| `<ellipse>`          | :x: Not supported            | Partial support (see 1.)     | :x: Not supported |
+
+1. Not all units are supported
+
 ## `ry`
+
+See `rx`.
 
 ## `scale`
 
