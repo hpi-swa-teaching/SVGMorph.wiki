@@ -37,6 +37,8 @@ Not supported
 
 ## `<circle>`
 
+Partially supported
+
 | Attribute | cx                           | cy                           | r                            | pathLength        |
 |-----------|------------------------------|------------------------------|------------------------------|-------------------|
 | Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1., 2.) | :X: Not Supported |
@@ -56,6 +58,9 @@ See `<ellipse>`
 
 ## `<defs>`
 
+Supported.
+Often used in combination with `<use>`.
+
 ## `<desc>`
 
 Not supported
@@ -65,6 +70,8 @@ Not supported
 Not supported
 
 ## `<ellipse>`
+
+Partially supported
 
 | Attribute | cx                           | cy                           | rx                           | ry                           | pathLength        |
 |-----------|------------------------------|------------------------------|------------------------------|------------------------------|-------------------|
@@ -215,6 +222,11 @@ Not supported
 Not supported
 
 ## `<g>`
+Partially supported
+
+### Known Bugs
+* While scaling/ transforming the morph graphic artifacts occour.
+
 
 ## `<glyph>`
 
@@ -226,7 +238,15 @@ Not supported
 
 ## `<hatch>`
 
+Not supported
+
+Not included in SVG 2 and browsers.
+
 ## `<hatchpath>`
+
+Not supported
+
+Not included in SVG 2 and browsers.
 
 ## `<hkern>`
 
@@ -304,6 +324,8 @@ Partial support
 - `<tspan>`s without a position specified, will always be placed at the position of the surrounding `<text>` element rather than at the correct position in the text flow.
 
 ## `<use>`
+
+Not supported.
 
 ## `<view>`
 
