@@ -22,7 +22,7 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `accumulate`
 
-:x: Not supported
+:x: Not supportedhttps://github.com/hpi-swa-teaching/SVGMorph.wiki.git
 
 ## `additive`
 
@@ -165,6 +165,14 @@ If the section for an attribute is empty, it is currently unknown whether the el
 See `cx`.
 
 ## `d`
+
+|        | M | m | L | l| H| h | V | v | C | c | S | s | Q | q | T | t | A | a | Z | z |
+|--------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `<path>`|Supported|Supported|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)| Partial support (see 1.)|Partial support(see 1.)||
+
+### Known bugs
+1. All segments are translated to morph objects, but just the first of them is rendered.
+2. Renderer expects segments to have 4 control points (see Bezier based rendering), but lines just have 2 control points.
 
 ## `decelerate`
 

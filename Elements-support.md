@@ -59,7 +59,10 @@ See `<ellipse>`
 ## `<defs>`
 
 Supported.
+
 Often used in combination with `<use>`.
+
+Referecing of elements (in `<defs>`) works via their `id`.
 
 ## `<desc>`
 
@@ -253,16 +256,34 @@ Not included in SVG 2 and browsers.
 :warning: Deprecated – Won't be supported
 
 ## `<image>`
+Not supported
 
 ## `<line>`
+Partially supported
+
+### Known bugs
+* transforms (scaling, moving) of the canvas show no effect
+* when not parallel to x/y axis: line ending is a peak (>) - should be truncated (|)
 
 ## `<linearGradient>`
 
+Not supported
+
+### Known bugs
+* not drawn properly
+* behaves "weirdly" when canvas is transformed. Changes, but not as expected.
+
 ## `<marker>`
+
+Not supported
 
 ## `<mask>`
 
+Not supported
+
 ## `<metadata>`
+
+Not supported
 
 ## `<missing-glyph>`
 
@@ -270,13 +291,20 @@ Not included in SVG 2 and browsers.
 
 ## `<mpath>`
 
+Not supported
+
 ## `<path>`
+
+
 
 ## `<pattern>`
 
 ## `<polygon>`
 
 ## `<polyline>`
+
+### Known bugs
+* line ending is a peak (>) - should be trancated (|) (see `<line>`)
 
 ## `<radialGradient>`
 
@@ -288,6 +316,7 @@ Not included in SVG 2 and browsers.
 
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. `auto` value is not supported
+3. transforms (scaling, moving) of the canvas show no effect (see `<line>`)
 
 ## `<script>`
 
