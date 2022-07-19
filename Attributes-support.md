@@ -924,6 +924,10 @@ See `rx`.
 
 ## `visibility`
 
+:heavy_check_mark: Full support
+
+**Please note:** Elements with `visibility` set to `collapsed` or `hidden` should still be taken into account when calculating positions. This does not work for `<tspan>` elements and is a known bug. However, it also does not work if the visibility is set to `visible`, so this bug is not related to this attribute.
+
 ## `width`
 
 ## `widths`
