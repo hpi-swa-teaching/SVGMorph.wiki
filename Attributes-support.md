@@ -192,6 +192,15 @@ See `cx`.
 
 ## `display`
 
+|                      | `none`                   | `inherit`                | `inline`                        | *All other values*       |
+|----------------------|--------------------------|--------------------------|---------------------------------|--------------------------|
+| `<g>`, `<svg>`       | Partial support (see 1.) | Partial support (see 2.) | :heavy_check_mark: Full support | Partial support (see 2.) |
+| *All other elements* | :x: Not supported        | Partial support (see 2.) | :heavy_check_mark: Full support | Partial support (see 2.) |
+
+1. Elements with `display` set to `none` should not be part of the rendering tree and should therefore not be taken into account when computing bounds. This is currently not implemented. Nevertheless, there is currently no feature that relies on the bounds of `<g>`s or `<svg>`s.
+2. At the moment, `inherit` is treated like any value but `none`, so the element will be displayed. However, children of elements with `display` set to `none` should never be displayed, so the wrong interpretation does not cause any visible issues. On export, `inherit` will be exported correctly.
+3. Will be displayed like `inline` which should be fine in most cases. No special features like grids are supported.
+
 ## `divisor`
 
 :x: Not supported
