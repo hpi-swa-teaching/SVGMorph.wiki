@@ -606,10 +606,10 @@ See `cx`.
 
 ## `r`
 
-|                  | *length*                     | *percentage*            |
-|------------------|------------------------------|-------------------------|
-| <circle>         | Partially supported (see 1.) | :x: Not supported       |
-| <radialGradient> | :grey_question: Unknown      | :grey_question: Unknown |
+|                    | *length*                     | *percentage*            |
+|--------------------|------------------------------|-------------------------|
+| `<circle>`         | Partially supported (see 1.) | :x: Not supported       |
+| `<radialGradient>` | :grey_question: Unknown      | :grey_question: Unknown |
 
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 
