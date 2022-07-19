@@ -372,6 +372,13 @@ See `cx`.
 
 ## `id`
 
+:heavy_check_mark: Full support
+
+### Please note
+
+- The validity of IDs is not validated. Therefore, invalid IDs may be exported if the original document contained invalid IDs. Invalid IDs include the same ID for multiple elements or IDs with invalid characters.
+- Although IDs can be specified and will be parsed for every element, they might not be usable for every purpose, like referencing clip paths. Please refer to the documentation of the attribute you want to supply with IDs of other elements.
+
 ## `ideographic`
 
 :warning: This attribute is deprecated. It won't be supported.
