@@ -52,6 +52,8 @@ See `<ellipse>`
 
 ## `<clipPath>`
 
+Not supported
+
 ## `<cursor>`
 
 :warning: Deprecated – Won't be supported
@@ -299,6 +301,8 @@ Not supported
 
 ## `<pattern>`
 
+Not supported
+
 ## `<polygon>`
 
 ## `<polyline>`
@@ -324,21 +328,35 @@ Not supported
 
 ## `<set>`
 
+Not supported
+
 ## `<stop>`
 
+Not supported
+
 ## `<style>`
+
+Not supported
 
 ## `<svg>`
 
 ## `<switch>`
 
+Not supported
+
 ## `<symbol>`
+
+Not supported
 
 ## `<text>`
 
 ## `<textPath>`
 
+Not supported
+
 ## `<title>`
+
+Not supported
 
 ## `<tref>`
 
@@ -357,6 +375,8 @@ Partial support
 Not supported.
 
 ## `<view>`
+
+Not supported
 
 ## `<vkern>`
 
