@@ -310,9 +310,15 @@ See `cx`.
 
 ## `fr`
 
+:x: Not supported
+
 ## `fx`
 
+:x: Not supported
+
 ## `fy`
+
+:x: Not supported
 
 ## `g1`
 
