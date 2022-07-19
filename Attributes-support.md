@@ -98,6 +98,8 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `class`
 
+:x: Not supported
+
 ## `clip`
 
 :warning: This attribute is deprecated. It won't be supported.
@@ -168,11 +170,12 @@ See `cx`.
 
 |        | M | m | L | l| H| h | V | v | C | c | S | s | Q | q | T | t | A | a | Z | z |
 |--------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `<path>`|Supported|Supported|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)| Partial support (see 1.)|Partial support(see 1.)||
+| `<path>`|Supported|Supported|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)| Partial support (see 1.)|Partial support(see 1.)|Partial support (see 1.)|Partial support (see 1.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Partial support (see 3.)|Partial support (see 3.)|Not supported|Not supported|
 
 ### Known bugs
 1. All segments are translated to morph objects, but just the first of them is rendered.
 2. Renderer expects segments to have 4 control points (see Bezier based rendering), but lines just have 2 control points.
+3. Large arcs are split into multiple bezier curves (e.g. 4) but just the first is rendered. Might relate to (1.)
 
 ## `decelerate`
 
@@ -191,6 +194,15 @@ See `cx`.
 :x: Not supported
 
 ## `display`
+
+|                      | `none`                   | `inherit`                | `inline`                        | *All other values*       |
+|----------------------|--------------------------|--------------------------|---------------------------------|--------------------------|
+| `<g>`, `<svg>`       | Partial support (see 1.) | Partial support (see 2.) | :heavy_check_mark: Full support | Partial support (see 2.) |
+| *All other elements* | :x: Not supported        | Partial support (see 2.) | :heavy_check_mark: Full support | Partial support (see 2.) |
+
+1. Elements with `display` set to `none` should not be part of the rendering tree and should therefore not be taken into account when computing bounds. This is currently not implemented. Nevertheless, there is currently no feature that relies on the bounds of `<g>`s or `<svg>`s.
+2. At the moment, `inherit` is treated like any value but `none`, so the element will be displayed. However, children of elements with `display` set to `none` should never be displayed, so the wrong interpretation does not cause any visible issues. On export, `inherit` will be exported correctly.
+3. Will be displayed like `inline` which should be fine in most cases. No special features like grids are supported.
 
 ## `divisor`
 
@@ -298,9 +310,15 @@ See `cx`.
 
 ## `fr`
 
+:x: Not supported
+
 ## `fx`
 
+:x: Not supported
+
 ## `fy`
+
+:x: Not supported
 
 ## `g1`
 
@@ -353,6 +371,13 @@ See `cx`.
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `id`
+
+:heavy_check_mark: Full support
+
+### Please note
+
+- The validity of IDs is not validated. Therefore, invalid IDs may be exported if the original document contained invalid IDs. Invalid IDs include the same ID for multiple elements or IDs with invalid characters.
+- Although IDs can be specified and will be parsed for every element, they might not be usable for every purpose, like referencing clip paths. Please refer to the documentation of the attribute you want to supply with IDs of other elements.
 
 ## `ideographic`
 
@@ -778,6 +803,8 @@ See `rx`.
 
 ## `style`
 
+:x: Not supported
+
 ## `surfaceScale`
 
 :x: Not supported
@@ -913,6 +940,10 @@ See `rx`.
 :x: Not supported
 
 ## `visibility`
+
+:heavy_check_mark: Full support
+
+**Please note:** Elements with `visibility` set to `collapsed` or `hidden` should still be taken into account when calculating positions. This does not work for `<tspan>` elements and is a known bug. However, it also does not work if the visibility is set to `visible`, so this bug is not related to this attribute.
 
 ## `width`
 
