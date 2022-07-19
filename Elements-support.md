@@ -297,7 +297,9 @@ Not supported
 
 ## `<path>`
 
-
+| Attribute |
+|-----------|
+| Support   |
 
 ## `<pattern>`
 
@@ -305,12 +307,20 @@ Not supported
 
 ## `<polygon>`
 
+| Attribute |
+|-----------|
+| Support   |
+
 ## `<polyline>`
 
 ### Known bugs
 * line ending is a peak (>) - should be trancated (|) (see `<line>`)
 
 ## `<radialGradient>`
+
+| Attribute |
+|-----------|
+| Support   |
 
 ## `<rect>`
 
@@ -340,6 +350,14 @@ Not supported
 
 ## `<svg>`
 
+| Attribute | x             | y             | width                        | height                       | viewBox              | preserveAspectRatio | baseProfile                               | contentScriptType                         | contentStyleType                          | version                                   |
+|-----------|---------------|---------------|------------------------------|------------------------------|----------------------|---------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
+| Support   | Not supported | Not supported | Partially supported (see 1.) | Partially supported (see 1.) | Supported (see 3.)   | Not supported       | :warning: Deprecated – Won't be supported | :warning: Deprecated – Won't be supported | :warning: Deprecated – Won't be supported | :warning: Deprecated – Won't be supported |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. Only top level `<svg>` tags are supported
+3. The first two values specify the location of the SVGMorph when created, the last two values the width and height (which are ignored if width and height are set)
+
 ## `<switch>`
 
 Not supported
@@ -349,6 +367,12 @@ Not supported
 Not supported
 
 ## `<text>`
+
+| Attribute | x                            | y                            | dx                 | dy                | rotate            | lengthAdjust       | textLength         |
+|-----------|------------------------------|------------------------------|--------------------|-------------------|-------------------|--------------------|--------------------|
+| Support   | Partially supported (see 1.) | Partially supported (see 1.) | :x: Not supported  | :x: Not supported | :x: Not supported |  :x: Not supported |  :x: Not supported |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 
 ## `<textPath>`
 
