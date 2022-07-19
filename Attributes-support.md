@@ -168,11 +168,12 @@ See `cx`.
 
 |        | M | m | L | l| H| h | V | v | C | c | S | s | Q | q | T | t | A | a | Z | z |
 |--------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `<path>`|Supported|Supported|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)| Partial support (see 1.)|Partial support(see 1.)||
+| `<path>`|Supported|Supported|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)| Partial support (see 1.)|Partial support(see 1.)|Partial support (see 1.)|Partial support (see 1.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Partial support (see 3.)|Partial support (see 3.)|Not supported|Not supported|
 
 ### Known bugs
 1. All segments are translated to morph objects, but just the first of them is rendered.
 2. Renderer expects segments to have 4 control points (see Bezier based rendering), but lines just have 2 control points.
+3. Large arcs are split into multiple bezier curves (e.g. 4) but just the first is rendered. Might relate to (1.)
 
 ## `decelerate`
 
