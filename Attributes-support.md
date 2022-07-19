@@ -98,6 +98,8 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `class`
 
+:x: Not supported
+
 ## `clip`
 
 :warning: This attribute is deprecated. It won't be supported.
@@ -787,6 +789,8 @@ See `rx`.
 ## `stroke-width`
 
 ## `style`
+
+:x: Not supported
 
 ## `surfaceScale`
 
