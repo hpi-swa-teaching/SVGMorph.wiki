@@ -262,6 +262,8 @@ See `cx`.
 
 ## `fill-opacity`
 
+:heavy_check_mark: Full support
+
 ## `fill-rule`
 
 ## `filter`
@@ -543,6 +545,11 @@ See `cx`.
 
 ## `opacity`
 
+Partial support.
+
+For strokes, this property is only taken into account if the `stroke` property is set for the same element.
+The opacity won't overridde inherited strokes.
+
 ## `operator`
 
 :x: Not supported
@@ -814,6 +821,11 @@ See `rx`.
 :x: Not supported
 
 ## `stroke-opacity`
+
+Partial support.
+
+This property is only taken into account if the `stroke` property is set for the same element.
+The opacity of inherited strokes won't be overridden.
 
 ## `stroke-width`
 
