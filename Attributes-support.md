@@ -258,7 +258,7 @@ See `cx`.
 4. The gradient will only be rendered correctly if the `<circle>` or `<element>` has its upper left corner at `(0, 0)` in the morphic world.
 5. Since `<pattern>`s are not supported yet, they cannot be referenced.
 6. Color keywords will only be recognized in lowercase, while the color names should be case-insensitive according to the specification.
-7. The aplha value will be ignored. This violates the specification, which states that a user agent must ignore unknown properties and must never support certain values partially.
+7. The alpha value will be ignored. This violates the specification, which states that a user agent must ignore unknown properties and must never support certain values partially.
 
 ## `fill-opacity`
 
@@ -816,7 +816,13 @@ See `rx`.
 
 ## `stop-color`
 
+:heavy_check_mark: Fully supported
+
+See `fill` and `stroke` for supported color specifications.
+
 ## `stop-opacity`
+
+:heavy_check_mark: Fully supported
 
 ## `strikethrough-position`
 
