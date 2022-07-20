@@ -902,6 +902,10 @@ The opacity of inherited strokes won't be overridden.
 
 ## `text-anchor`
 
+:heavy_check_mark: Full support
+
+**Please note:** The interpretation of the `text-anchor` attribute depends on the `direction` attribute, which is currently not supported. Therefore, the default value `ltr` will be assumed.
+
 ## `text-decoration`
 
 :x: Not supported
