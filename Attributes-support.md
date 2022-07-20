@@ -931,6 +931,11 @@ The opacity of inherited strokes won't be overridden.
 
 ## `transform`
 
+|                                        | *All values*                                                    |
+|----------------------------------------|-----------------------------------------------------------------|
+| `<linearGradient>`, `<radialGradient>` | :x: Not supported (see [gradientTransform](#gradienttransform)) |
+| *All other elements*                   | :heavy_check_mark: Full support                                 |
+
 ## `transform-origin`
 
 :x: Not supported
