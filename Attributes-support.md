@@ -637,6 +637,8 @@ The opacity won't overridde inherited strokes.
 
 ## `points`
 
+:heavy_check_mark: Full support
+
 ## `pointsAtX`
 
 :x: Not supported
