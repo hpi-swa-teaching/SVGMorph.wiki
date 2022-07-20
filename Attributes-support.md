@@ -289,6 +289,7 @@ See `cx`.
 :x: Not supported
 
 ## `font-family`
+
 Partial support.
 
 | serif     | sans-serif | installed fonts on the system | all other generic values |
@@ -368,6 +369,10 @@ Partial support.
 :warning: This attribute is deprecated. It won't be supported.
 
 ## `gradientTransform`
+
+:x: Not supported
+
+See [this issue](https://github.com/hpi-swa-teaching/SVGMorph/issues/76)
 
 ## `gradientUnits`
 
