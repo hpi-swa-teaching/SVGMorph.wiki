@@ -377,6 +377,14 @@ Partial support.
 
 ## `height`
 
+|          | auto          | length                         | percentage                 |
+|----------|---------------|--------------------------------|----------------------------|
+| `<svg>`  | Not supported | Partially supported (see 1.)   | :x: Not supported (see 2.) |
+| `<rect>` | Not supported | Partially supported (see 1.)   | :x: Not supported (see 2.) |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. When a percentage is given, the % is just ignored, and the value is parsed as a number
+
 ## `href`
 
 :x: Not supported
@@ -995,6 +1003,14 @@ The opacity of inherited strokes won't be overridden.
 **Please note:** Elements with `visibility` set to `collapsed` or `hidden` should still be taken into account when calculating positions. This does not work for `<tspan>` elements and is a known bug. However, it also does not work if the visibility is set to `visible`, so this bug is not related to this attribute.
 
 ## `width`
+
+|          | auto          | length                         | percentage                 |
+|----------|---------------|--------------------------------|----------------------------|
+| `<svg>`  | Not supported | Partially supported (see 1.)   | :x: Not supported (see 2.) |
+| `<rect>` | Not supported | Partially supported (see 1.)   | :x: Not supported (see 2.) |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. When a percentage is given, the % is just ignored, and the value is parsed as a number
 
 ## `widths`
 
