@@ -568,6 +568,8 @@ Partial support.
 
 ## `offset`
 
+:x: Not supported
+
 ## `opacity`
 
 Partial support.
