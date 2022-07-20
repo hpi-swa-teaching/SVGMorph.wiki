@@ -684,6 +684,8 @@ The opacity won't overridde inherited strokes.
 
 ## `radius`
 
+:x: Not supported
+
 ## `referrerPolicy`
 
 :x: Not supported
