@@ -476,6 +476,8 @@ See `cx`.
 
 ## `local`
 
+:warning: This attribute is deprecated. It won't be supported.
+
 ## `marker-end`
 
 :x: Not supported
@@ -533,6 +535,8 @@ See `cx`.
 :x: Not supported
 
 ## `mode`
+
+:x: Not supported
 
 ## `name`
 
@@ -887,6 +891,8 @@ The opacity of inherited strokes won't be overridden.
 :x: Not supported
 
 ## `type`
+
+:x: Not supported
 
 ## `u1`
 
