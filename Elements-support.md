@@ -37,7 +37,7 @@ Not supported
 
 ## `<circle>`
 
-Partially supported
+Partial support
 
 ### Known Bugs
 
@@ -69,7 +69,7 @@ Not supported
 
 ## `<ellipse>`
 
-Partially supported
+Partial support
 
 ### Known Bugs
 
@@ -213,7 +213,7 @@ Not supported
 Not supported
 
 ## `<g>`
-Partially supported
+Partial supported
 
 ### Known Bugs
 * While scaling/ transforming the morph graphic artifacts occour.
@@ -247,7 +247,7 @@ Not included in SVG 2 and browsers.
 Not supported
 
 ## `<line>`
-Partially supported
+Partial support
 
 ### Known bugs
 * transforms (scaling, moving) of the canvas show no effect
@@ -255,7 +255,7 @@ Partially supported
 
 ## `<linearGradient>`
 
-Partially supported
+Partial support
 
 ### Known bugs
 * not drawn properly
