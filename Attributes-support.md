@@ -686,6 +686,7 @@ The opacity won't overridde inherited strokes.
 | `<radialGradient>` | :grey_question: Unknown      | :grey_question: Unknown |
 
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. The circle is rendered also for negative `<r>` values, which does not conform wit the standard.
 
 ## `radius`
 
@@ -743,10 +744,11 @@ The opacity won't overridde inherited strokes.
 
 |                      | `auto`                       | *length*                     | *percentage*      |
 |----------------------|------------------------------|------------------------------|-------------------|
-| `<ellipse>`          | :x: Not supported            | Partial support (see 1.)     | :x: Not supported |
+| `<ellipse>`          | :x: Not supported            | Partial support (see 1.,2.)     | :x: Not supported |
 | `<rect>`             | :x: Not supported            | :x: Not supported            | :x: Not supported |
 
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. Rendered also for negative values - not conform with standard.
 
 ## `ry`
 

@@ -39,13 +39,6 @@ Not supported
 
 Partially supported
 
-| Attribute | cx                           | cy                           | r                            | pathLength        |
-|-----------|------------------------------|------------------------------|------------------------------|-------------------|
-| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1., 2.) | :X: Not Supported |
-
-1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
-2. The circle is rendered also for negative `r` values, which does not conform wit the standard.
-
 ### Known Bugs
 
 See `<ellipse>`
@@ -77,13 +70,6 @@ Not supported
 ## `<ellipse>`
 
 Partially supported
-
-| Attribute | cx                           | cy                           | rx                           | ry                           | pathLength        |
-|-----------|------------------------------|------------------------------|------------------------------|------------------------------|-------------------|
-| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1., 2.) | Partially supported (see 1., 2.) | :x: Not Supported |
-
-1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
-2. `auto` value is not supported.
 
 ### Known Bugs
 
@@ -297,31 +283,47 @@ Not supported
 
 ## `<path>`
 
+Partial support
+
+### Known bugs
+* mainly depend on what is supported by `<d>` attribute
+
 ## `<pattern>`
 
 Not supported
 
 ## `<polygon>`
 
-## `<polyline>`
+Partial support
 
 ### Known bugs
-* line ending is a peak (>) - should be trancated (|) (see `<line>`)
+1. Big `<stroke>` adds additional corners to e.g. haxagons. Might be related to `<line>` and `<polyline>` issues.
+
+## `<polyline>`
+
+Partial support
+
+### Known bugs
+* default attributes not yet implemented.
+* line ending is a peak (>) - should be truncated (|) (see `<line>`)
 
 ## `<radialGradient>`
 
+Partial support
+
+### Known bugs
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. When rendering circles or ellipses using our new bezier-based rendering methods, the position of gradients is currently not set correctly
 
 ## `<rect>`
 
-| Attribute | x                            | y                            | width                        | height                       | rx                | ry                | pathLength        |
-|-----------|------------------------------|------------------------------|------------------------------|------------------------------|-------------------|-------------------|-------------------|
-| Support   | Partially supported (see 1.) | Partially supported (see 1.) | Partially supported (see 1., 2.) | Partially supported (see 1., 2.) | :X: Not Supported | :X: Not Supported | :X: Not Supported |
+Partial support
 
+### Known bugs
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. `auto` value is not supported
-3. transforms (scaling, moving) of the canvas show no effect (see `<line>`)
+* all attributes not fully implemented
+* transforms (scaling, moving) of the canvas show no effect (see `<line>`)
 
 ## `<script>`
 
@@ -355,7 +357,13 @@ Not supported
 
 ## `<text>`
 
+Partial support
+
+### Known bugs
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. Partial support for transformation.
+    * Font just scales in both directions at a time and only when element is scaled along x-axis. So text cannot be stretched in either direction.
+    * Rotation makes the text (element) disappear.
 
 ## `<textPath>`
 
