@@ -779,11 +779,19 @@ See `rx`.
 
 ## `stroke`
 
-|                      | `currentcolor`             | *All other values*      |
-|----------------------|----------------------------|-------------------------|
-| *All other elements* | :x: Not supported (see 1.) | :grey_question: Unknown |
+|                                               | `currentcolor`             | `none`                     | Reference to gradient           | Reference to pattern       | `context-fill`, `context-stroke` | Color keywords (e.g. `lime`) | Three digit hex (e.g. `#0f0`) | Six digit hex (e.g. `#0f0`)     | RGB (e.g. `rgb(0, 255, 0)`)     | RGB percentages (e.g. `rgb(0%, 100%, 0%)`) | RGBA (e.g. `rgb(0, 255, 0, 0.5)`) | RGBA percentages (e.g. `rgb(0%, 100%, 0%, 0.5)`) | `transparent`                   | HSL and HSLA               |
+|-----------------------------------------------|----------------------------|----------------------------|---------------------------------|----------------------------|----------------------------------|------------------------------|-------------------------------|---------------------------------|---------------------------------|--------------------------------------------|-----------------------------------|--------------------------------------------------|---------------------------------|----------------------------|
+| `<circle>`, `<ellipse>`                       | :x: Not supported (see 1.) | Partial support (see 2.)   | Partial support (see 3.)        | :x: Not supported (see 4.) | :x: Not supported                | Partial support (see 5.)     | Not supported                 | :heavy_check_mark: Full support | :heavy_check_mark: Full support | :heavy_check_mark: Full support            | Partial support (see 6.)          | Partial support (see 6.)                         | :heavy_check_mark: Full support | :x: Not supported          |
+| `<path>`, `<polygon>`, `<polyline>`, `<rect>` | :x: Not supported (see 1.) | Partial support (see 2.)   | :heavy_check_mark: Full support | :x: Not supported (see 4.) | :x: Not supported                | Partial support (see 5.)     | Not supported                 | :heavy_check_mark: Full support | :heavy_check_mark: Full support | :heavy_check_mark: Full support            | Partial support (see 6.)          | Partial support (see 6.)                         | :heavy_check_mark: Full support | :x: Not supported          |
+| `<text>`, `<tspan>`                           | :x: Not supported (see 7.) | :x: Not supported (see 7.) | :x: Not supported (see 7.)      | :x: Not supported (see 7.) | :x: Not supported (see 7.)       | :x: Not supported (see 7.)   | :x: Not supported (see 7.)    | :x: Not supported (see 7.)      | :x: Not supported (see 7.)      | :x: Not supported (see 7.)                 | :x: Not supported (see 7.)        | :x: Not supported (see 7.)                       | :x: Not supported (see 7.)      | :x: Not supported (see 7.) |
 
-1. As the [`color` attribute](#color) is not supported yet, `currentcolor` cannot be used
+1. As the [`color` attribute](#color) is not supported yet, `currentcolor` cannot be used.
+2. A stroke of `none` will be displayed correctly, but in the export, it will show up as transparent stroke (`#00000000`) which might cause some issues.
+3. The gradient will only be rendered correctly if the `<circle>` or `<element>` has its upper left corner at `(0, 0)` in the morphic world.
+4. Since `<pattern>`s are not supported yet, they cannot be referenced.
+5. Color keywords will only be recognized in lowercase, while the color names should be case-insensitive according to the specification.
+6. The aplha value will be ignored. This violates the specification, which states that a user agent must ignore unknown properties and must never support certain values partially.
+7. Stroked characters (specified with `<text>` or `<tspan>`) are not supported.
 
 ## `stroke-dasharray`
 
