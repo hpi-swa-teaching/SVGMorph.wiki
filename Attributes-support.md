@@ -1032,13 +1032,7 @@ The opacity of inherited strokes won't be overridden.
 
 ## `width`
 
-|          | auto          | length                         | percentage                 |
-|----------|---------------|--------------------------------|----------------------------|
-| `<svg>`  | Not supported | Partially supported (see 1.)   | :x: Not supported (see 2.) |
-| `<rect>` | Not supported | Partially supported (see 1.)   | :x: Not supported (see 2.) |
-
-1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
-2. When a percentage is given, the % is just ignored, and the value is parsed as a number
+See `height`
 
 ## `widths`
 
@@ -1069,7 +1063,18 @@ The opacity of inherited strokes won't be overridden.
 
 ## `x1`
 
+|                    | number             | length                           | percentage                 |
+|--------------------|--------------------|----------------------------------|----------------------------|
+| `<line>`           | Supported          | :x: Partially supported (see 1.) | :x: Not supported (see 2.) |
+| `<linearGradient>` | Supported (see 3.) | Not supported (see 3.)           | Supported                  |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+2. When a percentage is given, the % is just ignored, and the value is parsed as a number
+3. this value on a `<linearGradient>` only makes sense when this value is between 0 and 1 and has no length units attached 
+
 ## `x2`
+
+See `x1`
 
 ## `xChannelSelector`
 
@@ -1121,7 +1126,11 @@ See `x`.
 
 ## `y1`
 
+See `x1`
+
 ## `y2`
+
+See `x1`
 
 ## `yChannelSelector`
 
