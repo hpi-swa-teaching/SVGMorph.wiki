@@ -269,10 +269,11 @@ Partially supported
 
 ## `<linearGradient>`
 
-Not supported
+Partially supported
 
 ### Known bugs
 * not drawn properly
+* does not differentiate different settings for `gradientUnits`
 * behaves "weirdly" when canvas is transformed. Changes, but not as expected.
 
 ## `<marker>`

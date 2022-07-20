@@ -376,6 +376,8 @@ See [this issue](https://github.com/hpi-swa-teaching/SVGMorph/issues/76)
 
 ## `gradientUnits`
 
+:x: Not Supported
+
 ## `hanging`
 
 :warning: This attribute is deprecated. It won't be supported.
