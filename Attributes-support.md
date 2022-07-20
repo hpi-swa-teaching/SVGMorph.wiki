@@ -22,7 +22,7 @@ If the section for an attribute is empty, it is currently unknown whether the el
 
 ## `accumulate`
 
-:x: Not supportedhttps://github.com/hpi-swa-teaching/SVGMorph.wiki.git
+:x: Not supported
 
 ## `additive`
 
@@ -1076,7 +1076,7 @@ See `height`
 
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. When a percentage is given, the % is just ignored, and the value is parsed as a number
-3. this value on a `<linearGradient>` only makes sense when this value is between 0 and 1 and has no length units attached 
+3. this value on a `<linearGradient>` only makes sense when this value is between 0 and 1 and has no length units attached
 
 ## `x2`
 

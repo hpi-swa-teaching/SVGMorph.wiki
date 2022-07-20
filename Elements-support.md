@@ -346,7 +346,7 @@ Not supported
 2. Only top level `<svg>` tags are supported
 3. The first two values of the viewBox specify the location of the SVGMorph when created, the last two values the width and height (which are ignored if width and height are set)
 
-## `<switch>` Update: doch nur bis p
+## `<switch>`
 
 Not supported
 
