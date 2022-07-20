@@ -265,6 +265,7 @@ See `cx`.
 :heavy_check_mark: Full support
 
 ## `fill-rule`
+
 :x: Not supported
 
 ## `filter`
@@ -288,6 +289,11 @@ See `cx`.
 :x: Not supported
 
 ## `font-family`
+Partial support.
+
+| serif     | sans-serif | installed fonts on the system | all other generic values |
+|-----------|------------|-------------------------------|--------------------------|
+| Supported | Supported  | Supported                     | Not supported            |
 
 ## `font-size`
 
