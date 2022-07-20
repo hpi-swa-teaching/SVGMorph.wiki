@@ -775,6 +775,12 @@ See `rx`.
 
 ## `spreadMethod`
 
+|                | `pad`                        | *All other values*         |
+|----------------|------------------------------|----------------------------|
+| *All elements* | :heavy_check_mark: Supported | :x: Not supported (see 1.) |
+
+1. Will fall back to the default value `pad`
+
 ## `startOffset`
 
 :x: Not supported
