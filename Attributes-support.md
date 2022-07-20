@@ -698,6 +698,8 @@ The opacity won't overridde inherited strokes.
 
 ## `rel`
 
+:x: Not supported
+
 ## `rendering-intent`
 
 :x: Not supported
