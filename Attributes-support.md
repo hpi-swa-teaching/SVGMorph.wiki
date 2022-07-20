@@ -297,6 +297,12 @@ Partial support.
 
 ## `font-size`
 
+| *length*                 | *percentage*      |
+|--------------------------|-------------------|
+| Partial support (see 1.) | :x: Not supported |
+
+1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
+
 ## `font-size-adjust`
 
 :x: Not supported
