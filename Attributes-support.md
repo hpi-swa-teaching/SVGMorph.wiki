@@ -265,6 +265,7 @@ See `cx`.
 :heavy_check_mark: Full support
 
 ## `fill-rule`
+:x: Not supported
 
 ## `filter`
 
