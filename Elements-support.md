@@ -255,10 +255,11 @@ Partially supported
 
 ## `<linearGradient>`
 
-Not supported
+Partially supported
 
 ### Known bugs
 * not drawn properly
+* does not differentiate different settings for `gradientUnits`
 * behaves "weirdly" when canvas is transformed. Changes, but not as expected.
 
 ## `<marker>`
@@ -347,7 +348,7 @@ Not supported
 2. Only top level `<svg>` tags are supported
 3. The first two values of the viewBox specify the location of the SVGMorph when created, the last two values the width and height (which are ignored if width and height are set)
 
-## `<switch>` Update: doch nur bis p
+## `<switch>`
 
 Not supported
 
