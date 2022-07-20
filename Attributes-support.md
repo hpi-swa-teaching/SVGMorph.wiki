@@ -170,7 +170,7 @@ See `cx`.
 
 |        | M | m | L | l| H| h | V | v | C | c | S | s | Q | q | T | t | A | a | Z | z |
 |--------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `<path>`|Supported|Supported|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)| Partial support (see 1.)|Partial support(see 1.)|Partial support (see 1.)|Partial support (see 1.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Not Supported (see 2.)|Partial support (see 3.)|Partial support (see 3.)|Not supported|Not supported|
+| `<path>`|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)| Partial support (see 1.)|Partial support(see 1.)|Partial support (see 1.)|Partial support (see 1.)|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)|:x: Not Supported (see 2.)|Partial support (see 3.)|Partial support (see 3.)|:x: Not supported|:x: Not supported|
 
 ### Known bugs
 1. All segments are translated to morph objects, but just the first of them is rendered.
@@ -290,11 +290,9 @@ See `cx`.
 
 ## `font-family`
 
-Partial support.
-
 | serif     | sans-serif | installed fonts on the system | all other generic values |
 |-----------|------------|-------------------------------|--------------------------|
-| Supported | Supported  | Supported                     | Not supported            |
+| :heavy_check_mark: Supported | :heavy_check_mark: Supported  | :heavy_check_mark: Supported                     | :x: Not supported            |
 
 ## `font-size`
 
