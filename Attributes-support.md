@@ -246,11 +246,19 @@ See `cx`.
 
 ## `fill`
 
-|                      | `currentcolor`             | *All other values*      |
-|----------------------|----------------------------|-------------------------|
-| *All other elements* | :x: Not supported (see 1.) | :grey_question: Unknown |
+|                                                                                             | `freeze`, `remove`             | `currentcolor`                 | `none`                     | Reference to gradient           | Reference to pattern           | `context-fill`, `context-stroke` | Color keywords (e.g. `lime`) | Three digit hex (e.g. `#0f0`) | Six digit hex (e.g. `#0f0`)     | RGB (e.g. `rgb(0, 255, 0)`)     | RGB percentages (e.g. `rgb(0%, 100%, 0%)`) | RGBA (e.g. `rgb(0, 255, 0, 0.5)`) | RGBA percentages (e.g. `rgb(0%, 100%, 0%, 0.5)`) | `transparent`                   | HSL and HSLA               |
+|---------------------------------------------------------------------------------------------|--------------------------------|--------------------------------|----------------------------|---------------------------------|--------------------------------|----------------------------------|------------------------------|-------------------------------|---------------------------------|---------------------------------|--------------------------------------------|-----------------------------------|--------------------------------------------------|---------------------------------|----------------------------|
+| `<circle>`, `<ellipse>`                                                                     | *Not allowed on this elements* | :x: Not supported (see 1.)     | Partial support (see 3.)   | Partial support (see 4.)        | :x: Not supported (see 5.)     | :x: Not supported                | Partial support (see 6.)     | Not supported                 | :heavy_check_mark: Full support | :heavy_check_mark: Full support | :heavy_check_mark: Full support            | Partial support (see 7.)          | Partial support (see 7.)                         | :heavy_check_mark: Full support | :x: Not supported          |
+| `<path>`, `<polygon>`, `<polyline>`, `<rect>`, `<text>`, `<tspan>`                          | *Not allowed on this elements* | :x: Not supported (see 1.)     | Partial support (see 3.)   | :heavy_check_mark: Full support | :x: Not supported (see 5.)     | :x: Not supported                | Partial support (see 6.)     | Not supported                 | :heavy_check_mark: Full support | :heavy_check_mark: Full support | :heavy_check_mark: Full support            | Partial support (see 7.)          | Partial support (see 7.)                         | :heavy_check_mark: Full support | :x: Not supported          |
+| `<animate>`, `<animateColor>`, `<animateMotion>`, `<animateTransform>`, `<set>`             | :x: Not supported (see 2.)     | :x: Not supported (see 1., 2.) | :x: Not supported (see 2.) | :x: Not supported (see 2.)      | :x: Not supported (see 2., 5.) | :x: Not supported (see 2.)       | :x: Not supported (see 2.)   | :x: Not supported (see 2.)    | :x: Not supported (see 2.)      | :x: Not supported (see 2.)      | :x: Not supported (see 2.)                 | :x: Not supported (see 2.)        | :x: Not supported (see 2.)                       | :x: Not supported (see 2.)      | :x: Not supported (see 2.) |
 
 1. As the [`color` attribute](#color) is not supported yet, `currentcolor` cannot be used
+2. At the moment, there is no support for animations. Therefore, the respective elements and attribute values cannot be used.
+3. A fill of `none` will be displayed correctly, but in the export, it will show up as transparent fill (`#00000000`) which might cause some issues.
+4. The gradient will only be rendered correctly if the `<circle>` or `<element>` has its upper left corner at `(0, 0)` in the morphic world.
+5. Since `<pattern>`s are not supported yet, they cannot be referenced.
+6. Color keywords will only be recognized in lowercase, while the color names should be case-insensitive according to the specification.
+7. The aplha value will be ignored. This violates the specification, which states that a user agent must ignore unknown properties and must never support certain values partially.
 
 ## `fill-opacity`
 
