@@ -75,10 +75,10 @@ Partial support
 
 These defects are related to the bezier-based rendereing approach.
 We chose this approach to fix [!12](https://github.com/hpi-swa-teaching/SVGMorph/issues/12).
-The build-in stroke methods use square stencils, resulting in incorrect renderings for significant `border-width`s.
+The build-in stroke methods use square stencils, resulting in incorrect renderings for significant `stroke-width`s.
 
 * [Gradients are not properly supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/67)
-* [Large `border-width`s are rendered incorrectly](https://github.com/hpi-swa-teaching/SVGMorph/issues/66)
+* [Large `stroke-width`s are rendered incorrectly](https://github.com/hpi-swa-teaching/SVGMorph/issues/66)
 
 ## `<feBlend>`
 
