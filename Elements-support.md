@@ -5,7 +5,7 @@ Empty sections represent that it is currently unknown whether the element is sup
 
 ## `<a>`
 
-Not supported
+:x: Not supported
 
 ## `<altGlyph>`
 
@@ -21,7 +21,7 @@ Not supported
 
 ## `<animate>`
 
-Not supported
+:x: Not supported
 
 ## `<animateColor>`
 
@@ -29,11 +29,11 @@ Not supported
 
 ## `<animateMotion>`
 
-Not supported
+:x: Not supported
 
 ## `<animateTransform>`
 
-Not supported
+:x: Not supported
 
 ## `<circle>`
 
@@ -45,7 +45,7 @@ See `<ellipse>`
 
 ## `<clipPath>`
 
-Not supported
+:x: Not supported
 
 ## `<cursor>`
 
@@ -61,11 +61,11 @@ Referecing of elements (in `<defs>`) works via their `id`.
 
 ## `<desc>`
 
-Not supported
+:x: Not supported
 
 ## `<discard>`
 
-Not supported
+:x: Not supported
 
 ## `<ellipse>`
 
@@ -75,114 +75,114 @@ Partial support
 
 These defects are related to the bezier-based rendereing approach.
 We chose this approach to fix [!12](https://github.com/hpi-swa-teaching/SVGMorph/issues/12).
-The build-in stroke methods use square stencils, resulting in incorrect renderings for significant `stroke-width`s.
+The build-in stroke methods use square stencils, resulting in incorrect renderings for significant `border-width`s.
 
 * [Gradients are not properly supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/67)
-* [Large `stroke-width`s are rendered incorrectly](https://github.com/hpi-swa-teaching/SVGMorph/issues/66)
+* [Large `border-width`s are rendered incorrectly](https://github.com/hpi-swa-teaching/SVGMorph/issues/66)
 
 ## `<feBlend>`
 
-Not supported
+:x: Not supported
 
 ## `<feColorMatrix>`
 
-Not supported
+:x: Not supported
 
 ## `<feComponentTransfer>`
 
-Not supported
+:x: Not supported
 
 ## `<feComposite>`
 
-Not supported
+:x: Not supported
 
 ## `<feConvolvematrix>`
 
-Not supported
+:x: Not supported
 
 ## `<feDiffuseLighting>`
 
-Not supported
+:x: Not supported
 
 ## `<feDisplacementMap>`
 
-Not supported
+:x: Not supported
 
 ## `<feDistantLight>`
 
-Not supported
+:x: Not supported
 
 ## `<feDropShadow>`
 
-Not supported
+:x: Not supported
 
 ## `<feFlood>`
 
-Not supported
+:x: Not supported
 
 ## `<feFuncA>`
 
-Not supported
+:x: Not supported
 
 ## `<feFuncB>`
 
-Not supported
+:x: Not supported
 
 ## `<feFuncG>`
 
-Not supported
+:x: Not supported
 
 ## `<feFuncR>`
 
-Not supported
+:x: Not supported
 
 ## `<feGaussianBlur>`
 
-Not supported
+:x: Not supported
 
 ## `<feImage>`
 
-Not supported
+:x: Not supported
 
 ## `<feMerge>`
 
-Not supported
+:x: Not supported
 
 ## `<feMergeNode>`
 
-Not supported
+:x: Not supported
 
 ## `<feMorphology>`
 
-Not supported
+:x: Not supported
 
 ## `<feOffset>`
 
-Not supported
+:x: Not supported
 
 ## `<fePointLight>`
 
-Not supported
+:x: Not supported
 
 ## `<feSpecularLighting>`
 
-Not supported
+:x: Not supported
 
 ## `<feSpotLight>`
 
-Not supported
+:x: Not supported
 
 ## `<feTile>`
 
-Not supported
+:x: Not supported
 
 ## `<feTurbulence>`
 
-Not supported
+:x: Not supported
 
 ## `<filter>`
 
-Not supported
+:x: Not supported
 
 ## `<font>`
 
@@ -210,7 +210,7 @@ Not supported
 
 ## `<foreignObject>`
 
-Not supported
+:x: Not supported
 
 ## `<g>`
 Partial supported
@@ -229,13 +229,13 @@ Partial supported
 
 ## `<hatch>`
 
-Not supported
+:x: Not supported
 
 Not included in SVG 2 and browsers.
 
 ## `<hatchpath>`
 
-Not supported
+:x: Not supported
 
 Not included in SVG 2 and browsers.
 
@@ -250,7 +250,6 @@ Not supported
 Partial support
 
 ### Known bugs
-* transforms (scaling, moving) of the canvas show no effect
 * when not parallel to x/y axis: line ending is a peak (>) - should be truncated (|)
 
 ## `<linearGradient>`
@@ -264,15 +263,15 @@ Partial support
 
 ## `<marker>`
 
-Not supported
+:x: Not supported
 
 ## `<mask>`
 
-Not supported
+:x: Not supported
 
 ## `<metadata>`
 
-Not supported
+:x: Not supported
 
 ## `<missing-glyph>`
 
@@ -280,7 +279,7 @@ Not supported
 
 ## `<mpath>`
 
-Not supported
+:x: Not supported
 
 ## `<path>`
 
@@ -291,7 +290,7 @@ Partial support
 
 ## `<pattern>`
 
-Not supported
+:x: Not supported
 
 ## `<polygon>`
 
@@ -324,25 +323,27 @@ Partial support
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. `auto` value is not supported
 * all attributes not fully implemented
-* transforms (scaling, moving) of the canvas show no effect (see `<line>`)
+
 
 ## `<script>`
 
-Not supported
+:x: Not supported
 
 ## `<set>`
 
-Not supported
+:x: Not supported
 
 ## `<stop>`
 
-Not supported
+:x: Not supported
 
 ## `<style>`
 
-Not supported
+:x: Not supported
 
 ## `<svg>`
+
+Partial support
 
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. Only top level `<svg>` tags are supported
@@ -350,11 +351,11 @@ Not supported
 
 ## `<switch>`
 
-Not supported
+:x: Not supported
 
 ## `<symbol>`
 
-Not supported
+:x: Not supported
 
 ## `<text>`
 
@@ -368,11 +369,11 @@ Partial support
 
 ## `<textPath>`
 
-Not supported
+:x: Not supported
 
 ## `<title>`
 
-Not supported
+:x: Not supported
 
 ## `<tref>`
 
@@ -388,11 +389,11 @@ Partial support
 
 ## `<use>`
 
-Not supported.
+:x: Not supported.
 
 ## `<view>`
 
-Not supported
+:x: Not supported
 
 ## `<vkern>`
 
