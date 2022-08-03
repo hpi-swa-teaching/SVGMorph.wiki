@@ -261,7 +261,9 @@ See `cx`.
 
 ## `fill-opacity`
 
-:heavy_check_mark: Full support
+Partial support
+
+For more details, please take a look at the [opacity](#opacity) attribute.
 
 ## `fill-rule`
 
@@ -578,8 +580,14 @@ See [this issue](https://github.com/hpi-swa-teaching/SVGMorph/issues/76)
 
 Partial support.
 
-For strokes, this property is only taken into account if the `stroke` property is set for the same element.
-The opacity won't overridde inherited strokes.
+According to the SVG specification, `fill-opacity` and `stroke-opacity` should modify the respective colors.
+Therefore, applying these attributes on nested elements *does not* result in a multiplication of the alpha values.
+
+However, the `opacity` attribute should be treated as follows:
+Imagine to paint the whole element on a separate canvas and then paint the canvas on the main image.
+Therefore, nested `opacity` values *do* result in multiplied values for the inner elements from a viewer's perspective.
+
+At the moment, all three attributes just manipulate the `fill`, `stroke` or both colors of the element they're specified on, so nesting and inheritance will not work as expected.
 
 ## `operator`
 
@@ -875,8 +883,7 @@ See `fill` and `stroke` for supported color specifications.
 
 Partial support.
 
-This property is only taken into account if the `stroke` property is set for the same element.
-The opacity of inherited strokes won't be overridden.
+For more details, please take a look at the [opacity](#opacity) attribute.
 
 ## `stroke-width`
 
