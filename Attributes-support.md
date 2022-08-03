@@ -173,6 +173,7 @@ See `cx`.
 | `<path>`|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|:heavy_check_mark: Supported|Partial support (see 1.)|Partial support (see 1.)|:heavy_check_mark: Supported|:heavy_check_mark: Supported|
 
 ### Known bugs
+
 1. Arcs are not rendered (& translated to bezier curves) properly.
 
 ## `decelerate`

@@ -213,9 +213,11 @@ The build-in stroke methods use square stencils, resulting in incorrect renderin
 :x: Not supported
 
 ## `<g>`
+
 Partial supported
 
 ### Known Bugs
+
 * While scaling/ transforming the morph graphic artifacts occour.
 
 
@@ -244,12 +246,15 @@ Not included in SVG 2 and browsers.
 :warning: Deprecated – Won't be supported
 
 ## `<image>`
+
 Not supported
 
 ## `<line>`
+
 Partial support
 
 ### Known bugs
+
 * when not parallel to x/y axis: line ending is a peak (>) - should be truncated (|)
 
 ## `<linearGradient>`
@@ -257,6 +262,7 @@ Partial support
 Partial support
 
 ### Known bugs
+
 * not drawn properly
 * does not differentiate different settings for `gradientUnits`
 * behaves "weirdly" when canvas is transformed. Changes, but not as expected.
@@ -286,6 +292,7 @@ Partial support
 Partial support
 
 ### Known bugs
+
 * mainly depend on what is supported by `<d>` attribute
 
 ## `<pattern>`
@@ -297,6 +304,7 @@ Partial support
 Partial support
 
 ### Known bugs
+
 1. Big `<stroke>` adds additional corners to e.g. haxagons. Might be related to `<line>` and `<polyline>` issues.
 
 ## `<polyline>`
@@ -304,6 +312,7 @@ Partial support
 Partial support
 
 ### Known bugs
+
 * default attributes not yet implemented.
 * line ending is a peak (>) - should be truncated (|) (see `<line>`)
 
@@ -312,6 +321,7 @@ Partial support
 Partial support
 
 ### Known bugs
+
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. When rendering circles or ellipses using our new bezier-based rendering methods, the position of gradients is currently not set correctly
 
@@ -320,6 +330,7 @@ Partial support
 Partial support
 
 ### Known bugs
+
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. `auto` value is not supported
 * all attributes not fully implemented
@@ -362,6 +373,7 @@ Partial support
 Partial support
 
 ### Known bugs
+
 1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
 2. Partial support for transformation.
     * Font just scales in both directions at a time and only when element is scaled along x-axis. So text cannot be stretched in either direction.
@@ -385,7 +397,7 @@ Partial support
 
 ### Known Bugs
 
-- `<tspan>`s without a position specified, will always be placed at the position of the surrounding `<text>` element rather than at the correct position in the text flow.
+* `<tspan>`s without a position specified, will always be placed at the position of the surrounding `<text>` element rather than at the correct position in the text flow.
 
 ## `<use>`
 
