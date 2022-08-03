@@ -322,18 +322,11 @@ Partial support
 
 ### Known bugs
 
-1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
-2. When rendering circles or ellipses using our new bezier-based rendering methods, the position of gradients is currently not set correctly
+1. When rendering circles or ellipses using our new bezier-based rendering methods, the position of gradients is currently not set correctly
 
 ## `<rect>`
 
-Partial support
-
-### Known bugs
-
-1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
-2. `auto` value is not supported
-* all attributes not fully implemented
+Supported
 
 
 ## `<script>`
@@ -356,9 +349,8 @@ Partial support
 
 Partial support
 
-1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
-2. Only top level `<svg>` tags are supported
-3. The first two values of the viewBox specify the location of the SVGMorph when created, the last two values the width and height (which are ignored if width and height are set)
+1. Only top level `<svg>` tags are supported
+2. The first two values of the viewBox specify the location of the SVGMorph when created, the last two values the width and height (which are ignored if width and height are set)
 
 ## `<switch>`
 
@@ -370,14 +362,7 @@ Partial support
 
 ## `<text>`
 
-Partial support
-
-### Known bugs
-
-1. [Not all length units are supported](https://github.com/hpi-swa-teaching/SVGMorph/issues/30)
-2. Partial support for transformation.
-    * Font just scales in both directions at a time and only when element is scaled along x-axis. So text cannot be stretched in either direction.
-    * Rotation makes the text (element) disappear.
+Supported
 
 ## `<textPath>`
 

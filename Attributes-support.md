@@ -936,10 +936,11 @@ The opacity of inherited strokes won't be overridden.
 
 ## `transform`
 
-|                                        | *All values*                                                    |
-|----------------------------------------|-----------------------------------------------------------------|
-| `<linearGradient>`, `<radialGradient>` | :x: Not supported (see [gradientTransform](#gradienttransform)) |
-| *All other elements*                   | :heavy_check_mark: Full support                                 |
+|                                        | `scaleX`                                                        | `scaleY`                                                        | `rotate`                                                        | *All values*                                                    |
+|----------------------------------------|-----------------------------------------------------------------|-----------------------------------------------------------------|-----------------------------------------------------------------|-----------------------------------------------------------------|
+| `<linearGradient>`, `<radialGradient>` | :x: Not supported (see [gradientTransform](#gradienttransform)) | :x: Not supported (see [gradientTransform](#gradienttransform)) | :x: Not supported (see [gradientTransform](#gradienttransform)) | :x: Not supported (see [gradientTransform](#gradienttransform)) |
+| `<text>`, `<tspan>`                    | Will also scale the text along the y axis                       | :x: Ignored, since `scaleX` also scalen on the y axis           | :x: Not supported, element will disappear                       | :heavy_check_mark: Full support                                 |
+| *All other elements*                   | :heavy_check_mark: Full support                                 | :heavy_check_mark: Full support                                 | :heavy_check_mark: Full support                                 | :heavy_check_mark: Full support                                 |
 
 ## `transform-origin`
 
