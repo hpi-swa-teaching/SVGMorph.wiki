@@ -1,3 +1,5 @@
+*We have created a more comprehensive list of all [elements](https://github.com/hpi-swa-teaching/SVGMorph/wiki/Elements-support) and [attributes](https://github.com/hpi-swa-teaching/SVGMorph/wiki/Attributes-support).*
+
 # Unsupported Features of SVG
 - SVG Patterns
 - SVG Linking(results in white windows with nothing in them)
